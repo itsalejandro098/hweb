@@ -1,0 +1,146 @@
+body {
+    font-family: Verdana, Geneva, sans-serif;
+    font-size: 100%;
+    margin: 0; /* Ej 3.1 */
+
+    /* degradado de fondo en la parte superior de la página, de http://www.colorzilla.com/gradient-editor/ */
+    background: -moz-linear-gradient(top,  #00ADB5 0%, #EEEEEE 2%);
+    background: -webkit-gradient(linear, left top, left bottom, color-stop(0%,#00ADB5),color-stop(2%,#EEEEEE));
+    background: -webkit-linear-gradient(top,  #00ADB5 0%,#EEEEEE 2%);
+    background: -o-linear-gradient(top,  #00ADB5 0%,#EEEEEE 2%);
+    background: -ms-linear-gradient(top,  #00ADB5 0%,#EEEEEE 2%);
+    background: linear-gradient(top,  #00ADB5 0%,#EEEEEE 2%);
+    filter: progid:DXImageTransform.Microsoft.gradient( startColorstr='#00ADB5', endColorstr='#EEEEEE',GradientType=0 );
+    background-repeat: repeat-x;
+    background-color: #EEEEEE; /* Navegadores antiguos */
+}
+
+
+/* estilos de enlace */
+a {
+    text-decoration: none;          /* Ej 2.4 */
+    border-bottom: 1px dotted;      /* Ej 2.5 */
+    padding-bottom: 0.1em;          /* Ej 2.6 */
+}
+a:link {
+    color: #393E46;
+}
+a:visited {
+    color: #393E46;
+}
+a:focus {
+    color: #008A91;
+}
+a:hover {
+    color: #008A91;
+}
+a:active {
+    color:#222831;
+}
+
+/* estilos para la sección de introducción */
+#intro {
+    text-align: center;
+    margin-top: 2em;    /* Ej 3.2 */
+    margin-bottom: 1em; /* Ej 3.2 */
+}
+#intro h1 {
+    margin-bottom: 0;   /* Ej 3.2 */
+}
+#intro h2 {
+    margin-top: -10px;  /* Ej 3.2 */
+    font-size: 1.2em;
+    text-transform: uppercase;
+    letter-spacing: .2em;
+    color: #008A91;
+}
+#intro p {
+    font-family: Georgia, "Times New Roman", Times, serif;
+    font-style: italic;
+    margin: 1em;        /* Ej 3.2 */
+}
+
+/* estilos para la navegación */
+#nav {
+    background-color: #222831;
+}
+#nav ul {
+    list-style:none;
+} 
+#nav ul li {
+    font-weight: normal;
+    text-transform: uppercase;
+}
+#nav ul a:link {
+    color: #fff;
+}
+#nav ul a:visited {
+    color: #fff;
+}
+#nav ul a:focus {
+    color:#00ADB5
+}
+#nav ul a:hover {
+    color: #00ADB5;
+}
+#nav ul a:active {
+    color:#222831;
+}
+
+/* estilos para la sección de productos */
+
+#products {
+    background-color: #FFF;
+    line-height: 1.5em;
+    padding: 1em;                  /* Ej 1.1 */
+    border: 3px double #00ADB5;    /* Ej 2.1 */
+    margin: 1em;                   /* Ej 3.3 */
+}
+#products h2 {
+    font-size: 1.2em;
+    color: #222831;
+    text-align: center;
+    text-transform: uppercase;
+}
+#products h3 {
+    font-size: 1em;
+    text-transform: uppercase;
+    color: #008A91;
+    border-top: 1px solid #008A91;   /* Ej 2.3 */
+    border-left: 3px solid #008A91;  /* Ej 2.3 */
+    padding-left: 1em;               /* Ej 2.3 */
+    margin-top: 2.5em;               /* Ej 3.4 */
+}
+
+/* estilos para el cuadro de testimonios */
+
+#testimonials {
+    background: #00ADB5 url(images/ex-circle-corner.gif) no-repeat left top;
+    font-size: .875em;
+    line-height: 1.5;
+    color: #222831;
+    padding: 1em;            /* Ej 1.2 (atajo) */
+    padding-left: 55px;      /* Ej 1.2 (anula solo la izquierda) */
+    border-radius: 20px;     /* Ej 2.2 */
+    margin: 1em 10%;         /* Ej 3.5 */
+}
+
+#testimonials h2 {
+    font-size: 1em;
+    text-transform: uppercase;
+    color: #222831;
+    letter-spacing: 3px;
+}
+
+
+/* estilos varios */
+
+em { 
+    color: #008A91;
+}
+
+p#copyright {
+    color:#393E46; 
+    font-size: .8em;
+    text-align: center;
+}
